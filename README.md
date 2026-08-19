@@ -2,7 +2,7 @@
 
 ### Information Systems Student | Full-Stack Agentic Developer
 
-I am a second-year **BS Information Systems** student at **De La Salle-College of Saint Benilde**. I focus on system analysis, building responsive, scalable, and user-centered digital solutions. My approach combines technical logic with a creative eye for design and content.
+I am a third-year **BS Information Systems** student at **De La Salle-College of Saint Benilde**. I focus on system analysis, building responsive, scalable, and user-centered digital solutions. My approach combines technical logic with a creative eye for design and content.
 
 ---
 
