@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" role="img" aria-label="April Abegail B. Chiu, Information Systems">
 <defs>
-<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.13"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.055"/></linearGradient>
-<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset=".55" stop-color="#FFFFFF" stop-opacity="0.08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
-<linearGradient id="sheen"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26272B"/><stop offset="1" stop-color="#17181B"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/><stop offset=".55" stop-color="#FFFFFF" stop-opacity="0.08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.30"/></linearGradient>
 <filter id="shadow" x="-10%" y="-30%" width="120%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
-<filter id="soft" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
 <clipPath id="clip"><path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z"/></clipPath>
 <path id="gA" d="M57 0H208L366 443H1011L1172 0H1322L771 1490H603ZM411 569 556 974C589 1068 632 1196 686 1375C740 1198 782 1073 818 974L965 569Z"/>
 <path id="gP" d="M197 0H339V566H684C998 566 1164 766 1164 1029C1164 1290 998 1490 683 1490H197ZM339 693V1363H677C909 1363 1023 1222 1023 1029C1023 835 909 693 678 693Z"/>
@@ -19,21 +17,12 @@
 <path id="gH" d="M197 0H339V698H1177V0H1319V1490H1177V825H339V1490H197Z"/>
 <path id="gU" d="M754 -23C1090 -23 1320 200 1320 506V1490H1178V516C1178 281 1010 109 754 109C498 109 329 281 329 516V1490H187V506C187 201 417 -23 754 -23Z"/>
 </defs>
-<style>
-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
-.s { animation: sweep 9s ease-in-out infinite; }
-@keyframes sweep { 0%, 25% { transform: translateX(-420px); } 75%, 100% { transform: translateX(1250px); } }
-@media (prefers-reduced-motion: reduce) { .s { animation: none; opacity: 0; } }
-</style>
-<path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" transform="translate(0 9)" fill="#000000" opacity="0.6" filter="url(#shadow)"/>
+<path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" transform="translate(0 9)" fill="#000000" opacity="0.35" filter="url(#shadow)"/>
 <path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="url(#body)"/>
 <g clip-path="url(#clip)">
-<path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="none" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="16" filter="url(#soft)"/>
-<g class="s"><rect x="0" y="0" width="240" height="236" fill="url(#sheen)" transform="skewX(-18)"/></g>
-<path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="none" stroke="url(#rim)" stroke-width="5"/>
+<path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="none" stroke="url(#rim)" stroke-width="2.5"/>
 </g>
 <path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="none" stroke="#FFFFFF" stroke-opacity=".20" stroke-width="1"/>
 <g fill="#F5F5F7" transform="translate(0 126) scale(0.031738 -0.031738)"><use href="#gA" x="1701"/><use href="#gP" x="3131"/><use href="#gR" x="4467"/><use href="#gI" x="5817"/><use href="#gL" x="6404"/><use href="#gA" x="8237"/><use href="#gB" x="9666"/><use href="#gE" x="11047"/><use href="#gG" x="12316"/><use href="#gA" x="13890"/><use href="#gI" x="15319"/><use href="#gL" x="15906"/><use href="#gB" x="17739"/><use href="#gdot" x="19120"/><use href="#gC" x="20374"/><use href="#gH" x="21916"/><use href="#gI" x="23482"/><use href="#gU" x="24070"/></g>
-<text x="58" y="168" font-size="19" letter-spacing="6" fill="#A1A1A6">INFORMATION SYSTEMS</text>
-<g font-size="19" fill="#A1A1A6" text-anchor="end"><text x="1192" y="90">Full-Stack Development</text><text x="1192" y="123">Systems Analysis</text><text x="1192" y="156">UI/UX Design</text></g>
+<text font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Helvetica, Arial, sans-serif" x="58" y="168" font-size="19" letter-spacing="6" fill="#A1A1A6">INFORMATION SYSTEMS</text>
 </svg>
