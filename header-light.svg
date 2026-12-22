@@ -6,6 +6,18 @@
 <filter id="shadow" x="-10%" y="-30%" width="120%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
 <filter id="soft" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
 <clipPath id="clip"><path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z"/></clipPath>
+<path id="gA" d="M57 0H208L366 443H1011L1172 0H1322L771 1490H603ZM411 569 556 974C589 1068 632 1196 686 1375C740 1198 782 1073 818 974L965 569Z"/>
+<path id="gP" d="M197 0H339V566H684C998 566 1164 766 1164 1029C1164 1290 998 1490 683 1490H197ZM339 693V1363H677C909 1363 1023 1222 1023 1029C1023 835 909 693 678 693Z"/>
+<path id="gR" d="M197 0H339V599H684C703 599 721 600 739 601L1062 0H1226L884 629C1068 690 1164 842 1164 1041C1164 1304 998 1490 683 1490H197ZM339 727V1363H677C909 1363 1023 1236 1023 1041C1023 849 909 727 678 727Z"/>
+<path id="gI" d="M339 1490H197V0H339Z"/>
+<path id="gL" d="M197 0H1048V127H340V1490H197Z"/>
+<path id="gB" d="M197 0H732C1051 0 1200 165 1200 392C1200 617 1046 753 904 763V775C1039 810 1142 915 1142 1101C1142 1324 995 1490 704 1490H197ZM339 127V695H735C933 695 1063 561 1063 393C1063 240 956 127 729 127ZM339 817V1363H701C902 1363 1005 1254 1005 1098C1005 936 888 817 714 817Z"/>
+<path id="gE" d="M197 0H1081V127H339V686H1021V813H339V1363H1067V1490H197Z"/>
+<path id="gG" d="M783 -20C1135 -20 1382 223 1382 600V723H813V597H1243C1238 300 1056 113 783 113C483 113 269 349 269 744C269 1143 485 1377 774 1377C1016 1377 1173 1218 1225 1023H1371C1323 1287 1099 1510 773 1510C395 1510 131 1212 131 744C131 278 392 -20 783 -20Z"/>
+<path id="gdot" d="M289 -12C349 -12 397 36 397 96C397 156 349 204 289 204C229 204 181 156 181 96C181 36 229 -12 289 -12Z"/>
+<path id="gC" d="M777 -20C1097 -20 1321 196 1368 468H1226C1184 265 1010 113 777 113C497 113 269 334 269 744C269 1153 497 1377 777 1377C1010 1377 1184 1226 1226 1022H1368C1320 1297 1095 1510 777 1510C400 1510 131 1212 131 744C131 277 400 -20 777 -20Z"/>
+<path id="gH" d="M197 0H339V698H1177V0H1319V1490H1177V825H339V1490H197Z"/>
+<path id="gU" d="M754 -23C1090 -23 1320 200 1320 506V1490H1178V516C1178 281 1010 109 754 109C498 109 329 281 329 516V1490H187V506C187 201 417 -23 754 -23Z"/>
 </defs>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -21,7 +33,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 
 <path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="none" stroke="url(#rim)" stroke-width="5"/>
 </g>
 <path d="M-60 34 H852 A46 46 0 0 1 898 80 V154 A46 46 0 0 1 852 200 H-60 Z" fill="none" stroke="#8E8E93" stroke-opacity=".45" stroke-width="1"/>
-<text x="56" y="126" font-size="64" font-weight="300" letter-spacing="1.5" fill="#1D1D1F" textLength="770" lengthAdjust="spacingAndGlyphs">APRIL ABEGAIL B. CHIU</text>
+<g fill="#1D1D1F" transform="translate(0 126) scale(0.031738 -0.031738)"><use href="#gA" x="1701"/><use href="#gP" x="3131"/><use href="#gR" x="4467"/><use href="#gI" x="5817"/><use href="#gL" x="6404"/><use href="#gA" x="8237"/><use href="#gB" x="9666"/><use href="#gE" x="11047"/><use href="#gG" x="12316"/><use href="#gA" x="13890"/><use href="#gI" x="15319"/><use href="#gL" x="15906"/><use href="#gB" x="17739"/><use href="#gdot" x="19120"/><use href="#gC" x="20374"/><use href="#gH" x="21916"/><use href="#gI" x="23482"/><use href="#gU" x="24070"/></g>
 <text x="58" y="168" font-size="19" letter-spacing="6" fill="#5A5A5E">INFORMATION SYSTEMS</text>
-<g font-size="19" fill="#5A5A5E" text-anchor="end"><text x="1192" y="90">Full-Stack Development</text><text x="1192" y="123">Systems Analysis</text><text x="1192" y="156">UI/UX Design</text></g>
+<g font-size="19" fill="#77777C" text-anchor="end"><text x="1192" y="90">Full-Stack Development</text><text x="1192" y="123">Systems Analysis</text><text x="1192" y="156">UI/UX Design</text></g>
 </svg>
