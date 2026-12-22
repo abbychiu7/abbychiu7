@@ -18,21 +18,12 @@ A centralized records and scheduling system, scalable across barangays.
 **ENTREE** &nbsp;·&nbsp; *Team Lead*<br>
 A professional networking and job platform for blue-collar and entry-level workers.
 
-## Technical Stack
+## Toolkit
 
-<table width="100%">
-  <tr><td width="26%"><b>Frontend</b></td><td width="74%">HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Angular</td></tr>
-  <tr><td width="26%"><b>Backend</b></td><td width="74%">C# &nbsp;·&nbsp; Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; .NET</td></tr>
-  <tr><td width="26%"><b>Database & Tools</b></td><td width="74%">SQL &nbsp;·&nbsp; Firebase</td></tr>
-</table>
-
-## Creative
-
-<table width="100%">
-  <tr><td width="26%"><b>Video</b></td><td width="74%">Adobe Premiere Pro &nbsp;·&nbsp; CapCut</td></tr>
-  <tr><td width="26%"><b>Content</b></td><td width="74%">Short films &nbsp;·&nbsp; Promotional reels</td></tr>
-  <tr><td width="26%"><b>Design</b></td><td width="74%">UI/UX &nbsp;·&nbsp; Color theory</td></tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./stack.svg#dark">
+  <img src="./stack.svg" width="100%" alt="Frontend: HTML, CSS, JavaScript, React, Angular. Backend: C#, Java, Python, Django, .NET. Data: SQL, Firebase. Design: UI/UX, color theory. Video: Adobe Premiere Pro, CapCut. Content: short films, promotional reels.">
+</picture>
 
 ## Connect
 
