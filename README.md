@@ -39,4 +39,4 @@ A professional networking and job platform for blue-collar and entry-level worke
 
 <br><br><br>
 
-<p align="center"><a href="https://www.linkedin.com/in/abby-chiu-b5b8a6239/">LinkedIn</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/april-abegail-chiu-b5b8a6239/">LinkedIn</a></p>
