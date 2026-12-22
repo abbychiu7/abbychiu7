@@ -2,7 +2,7 @@
 
 ### Hi, I'm Abby.
 
-I'm a third-year **BS Information Systems** student at **De La Salle-College of Saint Benilde**. I focus on systems analysis and on building responsive, scalable, and user-centered digital solutions, pairing technical logic with a creative eye for design and content.
+Third-year Information Systems student who utilizes technology to bridge business goals and community needs, turning gaps into solutions. Led research across 14 Metro Manila local government units on donating used clothes to people in need, and a 48-person team helping local offices serve residents faster. Focused on leading projects that solve real problems and deliver measurable results.
 
 <br>
 
@@ -37,6 +37,6 @@ A professional networking and job platform for blue-collar and entry-level worke
   <img src="https://cdn.simpleicons.org/sqlite/a1a1a6" height="38" alt="SQL" title="SQL">
 </p>
 
-<br><br><br>
+<br><br>
 
-<p align="center"><a href="https://www.linkedin.com/in/april-abegail-chiu-b5b8a6239/">LinkedIn</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/april-abegail-chiu-b5b8a6239/"><img src="./linkedin.svg" width="220" alt="LinkedIn"></a></p>
