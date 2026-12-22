@@ -37,10 +37,6 @@ A professional networking and job platform for blue-collar and entry-level worke
   <img src="https://cdn.simpleicons.org/sqlite/a1a1a6" height="38" alt="SQL" title="SQL">
 </p>
 
-<br>
-
-<p align="center">C# | UI/UX | Color theory | Premiere Pro | CapCut</p>
-
-<br><br>
+<br><br><br>
 
 <p align="center"><a href="https://www.linkedin.com/in/abby-chiu-b5b8a6239/">LinkedIn</a></p>
