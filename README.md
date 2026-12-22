@@ -4,7 +4,7 @@
 
 I'm a third-year **BS Information Systems** student at **De La Salle-College of Saint Benilde**. I focus on systems analysis and on building responsive, scalable, and user-centered digital solutions, pairing technical logic with a creative eye for design and content.
 
-## Selected Work
+<br>
 
 **School Registration Rating System** | *Lead Front-End Developer*<br>
 A Kotlin feedback app that helps the registrar understand students' registration experience.
@@ -15,14 +15,32 @@ A centralized records and scheduling system, scalable across barangays.
 **ENTREE** | *Team Lead*<br>
 A professional networking and job platform for blue-collar and entry-level workers.
 
-## Toolkit
+<br><br><br>
 
-<img src="./stack.svg#dark" width="100%" alt="Frontend: HTML, CSS, JavaScript, React, Angular. Backend: C#, Java, Python, Django, .NET. Data: SQL, Firebase. Design: UI/UX, color theory. Video: Adobe Premiere Pro, CapCut. Content: short films, promotional reels.">
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/abby-chiu-b5b8a6239/)
+<p align="center">
+  <img src="https://cdn.simpleicons.org/html5/a1a1a6" height="38" alt="HTML" title="HTML"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css/a1a1a6" height="38" alt="CSS" title="CSS"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/a1a1a6" height="38" alt="JavaScript" title="JavaScript"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/a1a1a6" height="38" alt="React" title="React"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/angular/a1a1a6" height="38" alt="Angular" title="Angular"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/firebase/a1a1a6" height="38" alt="Firebase" title="Firebase">
+</p>
 
 <br>
 
-<sub>Continuously improving and working toward building adaptive and intelligent digital solutions.</sub>
+<p align="center">
+  <img src="https://cdn.simpleicons.org/openjdk/a1a1a6" height="38" alt="Java" title="Java"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kotlin/a1a1a6" height="38" alt="Kotlin" title="Kotlin"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python/a1a1a6" height="38" alt="Python" title="Python"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/django/a1a1a6" height="38" alt="Django" title="Django"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dotnet/a1a1a6" height="38" alt=".NET" title=".NET"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/a1a1a6" height="38" alt="SQL" title="SQL">
+</p>
+
+<br>
+
+<p align="center">C# | UI/UX | Color theory | Premiere Pro | CapCut</p>
+
+<br><br>
+
+<p align="center"><a href="https://www.linkedin.com/in/abby-chiu-b5b8a6239/">LinkedIn</a></p>
