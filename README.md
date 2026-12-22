@@ -1,43 +1,43 @@
-# Hi, I'm Abby Chiu! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <img src="./header-light.svg" width="100%" alt="April Abegail B. Chiu, Information Systems">
+</picture>
 
-### Information Systems Student | Full-Stack Agentic Developer
+### Hi, I'm Abby.
 
-I am a third-year **BS Information Systems** student at **De La Salle-College of Saint Benilde**. I focus on system analysis, building responsive, scalable, and user-centered digital solutions. My approach combines technical logic with a creative eye for design and content.
+I'm a third-year **BS Information Systems** student at **De La Salle-College of Saint Benilde**. I focus on systems analysis and on building responsive, scalable, and user-centered digital solutions, pairing technical logic with a creative eye for design and content.
 
----
+## Selected Work
 
-## 💻 Technical Stack
+**School Registration Rating System** &nbsp;·&nbsp; *Lead Front-End Developer*<br>
+A Kotlin feedback app that helps the registrar understand students' registration experience.
 
-### **Frontend Development**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
+**Local Government Unit Management and Scheduling System** &nbsp;·&nbsp; *Analysis Team Lead*<br>
+A centralized records and scheduling system, scalable across barangays.
 
-### **Backend & Programming**
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+**ENTREE** &nbsp;·&nbsp; *Team Lead*<br>
+A professional networking and job platform for blue-collar and entry-level workers.
 
-### **Database & Tools**
-![SQL](https://img.shields.io/badge/sql-%2300758f.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+## Technical Stack
 
+<table width="100%">
+  <tr><td width="26%"><b>Frontend</b></td><td width="74%">HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Angular</td></tr>
+  <tr><td width="26%"><b>Backend</b></td><td width="74%">C# &nbsp;·&nbsp; Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; .NET</td></tr>
+  <tr><td width="26%"><b>Database & Tools</b></td><td width="74%">SQL &nbsp;·&nbsp; Firebase</td></tr>
+</table>
 
----
+## Creative
 
-## Creative & Digital Content
-Beyond the code, I have a passion for **video editing and digital content creation**. 
-* 🎬 **Video Editing:** Adobe Premiere Pro / CapCut
-* 📱 **Content:** Short Films & Promotional Reels
-* 🎨 **Design:** UI/UX and Color Theory (HSL)
+<table width="100%">
+  <tr><td width="26%"><b>Video</b></td><td width="74%">Adobe Premiere Pro &nbsp;·&nbsp; CapCut</td></tr>
+  <tr><td width="26%"><b>Content</b></td><td width="74%">Short films &nbsp;·&nbsp; Promotional reels</td></tr>
+  <tr><td width="26%"><b>Design</b></td><td width="74%">UI/UX &nbsp;·&nbsp; Color theory</td></tr>
+</table>
 
----
+## Connect
 
-## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abby-chiu-b5b8a6239/)
+[LinkedIn ↗](https://www.linkedin.com/in/abby-chiu-b5b8a6239/)
 
-*"Continuously improving and working toward building adaptive and intelligent digital solutions."*
+<br>
+
+<sub>Continuously improving and working toward building adaptive and intelligent digital solutions.</sub>
